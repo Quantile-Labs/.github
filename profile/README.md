@@ -12,6 +12,8 @@ We start from open models built in Africa and teach them to read their own langu
 
 Founded by [Kayode Adeniyi](https://www.linkedin.com/in/kadeniyi/), AI founder and PhD engineering researcher at Imperial College London.
 
+<p align="center"><img src="assets/africa-languages.gif" alt="Map of Africa. Swahili (NenoCore) is spoken by 88 to 200 million people across East Africa; Hausa (WazoCore) by 94 million, Yoruba by 47 million and Igbo by 31 million in Nigeria and its neighbours. Together, speakers equal to 17 to 24% of Africa's 1.55 billion people." width="100%"></p>
+
 ### Models
 
 | Model | Built on | Languages | Links |
