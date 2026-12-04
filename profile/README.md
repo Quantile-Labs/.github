@@ -17,6 +17,7 @@ Founded by [Kayode Adeniyi](https://www.linkedin.com/in/kadeniyi/), AI founder a
 | Model | Built on | Languages | Links |
 |---|---|---|---|
 | **WazoCore** | N-ATLaS, Nigeria | Yoruba, Hausa, Igbo | [Model](https://huggingface.co/quantile-labs/WazoCore-8B) · [Code](https://github.com/Quantile-Labs/wazocore) · [Page](https://quantilelabs.com/wazocore/) |
+| **NenoCore** | Llama 3.1 | Swahili | [Model](https://huggingface.co/quantile-labs/Llama-NenoCore-8B) · [Code](https://github.com/Quantile-Labs/Llama-NenoCore-8B) · [Page](https://quantilelabs.com/nenocore/) |
 | Next | | | One country after another |
 
 [quantilelabs.com](https://quantilelabs.com) · [Our bet](https://quantilelabs.com/bold-bet/) · [All models](https://quantilelabs.com/models/) · [Hugging Face](https://huggingface.co/quantile-labs)
