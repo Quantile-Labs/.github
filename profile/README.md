@@ -4,7 +4,7 @@
 
 # Quantile Labs
 
-**Africa's open AI models, made smarter, faster and lighter.**
+**Africa's open AI models, made smarter, faster and small enough to run offline.**
 
 AI reads text in small pieces called tokens. Words in African languages get split into more of them than English words, so the same answer is slower and costs more to run. We call this the token tax, and we cut it.
 
